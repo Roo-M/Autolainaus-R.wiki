@@ -8,19 +8,21 @@ Tietokanta koostuu kahdesta pääkäsitteestä `lainaaja` ja `auto`. Välittäv�
 # Tietokannan hallintajärjestelmä
 
 Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**. Hallinta tapahtuu **PG-Admin**-ohjelman avulla.
+
+Jos sitä ei ole, tässä hyvä ohje: https://www.w3schools.com/postgresql/postgresql_install.php
 > 💡 Jos SQL Power Architect -ohjelma hukkaa tietokanta-ajureita, poista `pl.ini`-tiedosto ja käynnistä ohjelma uudelleen. Tiedosto on käyttäjän profiilipolussa esim. `C:\Users\MikaVainio\pl.ini`. Polkumääritys löytyy ohjelman valikosta: `File - User Preferences - General`
 
-Esimerkki koulun/opettajan koneista:
+Asennuksen asetukset:
 ```
-Installation Directory: C:\Program Files\PostgreSQL\17
-Server Installation Directory: C:\Program Files\PostgreSQL\17
-Data Directory: C:\Program Files\PostgreSQL\17\data
-Database Port: 5433
+Installation Directory: Q:\koodaus_koulu\PostgreSQL\17
+Server Installation Directory: Q:\koodaus_koulu\PostgreSQL\17
+Data Directory: Q:\koodaus_koulu\PostgreSQL\17\data
+Database Port: 5432
 Database Superuser: postgres
 Operating System Account: NT AUTHORITY\NetworkService
 Database Service: postgresql-x64-17
-Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\17
-pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\17\pgAdmin 4
-Stack Builder Installation Directory: C:\Program Files\PostgreSQL\17
-Installation Log: C:\Users\MikaVainio\AppData\Local\Temp\install-postgresql.log
+Command Line Tools Installation Directory: Q:\koodaus_koulu\PostgreSQL\17
+pgAdmin4 Installation Directory: Q:\koodaus_koulu\PostgreSQL\17\pgAdmin 4
+Stack Builder Installation Directory: Q:\koodaus_koulu\PostgreSQL\17
+Installation Log: C:\Users\Roo\AppData\Local\Temp\install-postgresql.log
 ```
