@@ -20,6 +20,8 @@ Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä `pyside
 # Sovelluksen moduulirakenne
 Ohjelmisto hyödyntää **PostgreSQL**-tietokantapalvelinta. Siinä on kaksi erillistä sovellusta:
 
+![Sovellukset ja tietokanta](https://github.com/Roo-M/Autolainaus-R/blob/development/docs/pictures/Riippuvuudet-Sovellukset.drawio.png)
+
 1. Opiskelijan sovellus, joka mahdollistaa ainoastaan auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa `user.ui`. Python kielelle käännetty tiedosto on `user_ui.py` ja varsinainen ohjelmatiedosto `user.py`
 2. Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekisteröinnin. Pääikkuna on `administrative.ui`. Python kielelle käännetty tiedosto on `administrative_ui.py` ja varsinainen ohjelmatiedosto `administrative.py`
 
@@ -35,3 +37,7 @@ Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraav
 `settings.json` | Tietokantapalvelimen astukset on tallennettu JSON-objektiin.
 
 Moduulit on tallennettu kirjastoksi kansioon `lendingModules`. Jotta kansiota voi käyttää kirjastona sinne on luotava `__init__.py`-tiedosto.
+
+Tiedostojen väliset riippuvuudet ilmenevät seuraavasta kaaviosta:
+
+![Moduulien väliset riippuvuudet](https://github.com/Roo-M/Autolainaus-R/blob/development/docs/pictures/Riippuvuudet-Moduulit.drawio.png)
